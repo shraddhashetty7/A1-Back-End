@@ -1,0 +1,6 @@
+@A1_BackEnd_HostAddress = http://localhost:5115
+
+GET {{A1_BackEnd_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
