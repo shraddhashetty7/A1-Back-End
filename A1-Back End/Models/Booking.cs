@@ -9,5 +9,9 @@
         public DateTime BookingDate { get; set; }
         public required string ProblemDescription { get; set; }
         public string Status { get; set; } = "Pending";
+
+        public int? TechnicianId { get; set; }
+
+        public string? TechnicianName { get; set; }
     }
 }

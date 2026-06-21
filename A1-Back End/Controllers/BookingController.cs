@@ -89,6 +89,9 @@ namespace A1_BackEnd.Controllers
             existingBooking.ProblemDescription = updatedBooking.ProblemDescription;
             existingBooking.Status = updatedBooking.Status;
 
+            existingBooking.TechnicianId = updatedBooking.TechnicianId;
+            existingBooking.TechnicianName = updatedBooking.TechnicianName;
+
             var updatedJson = JsonSerializer.Serialize(
                 bookings,
                 new JsonSerializerOptions

@@ -63,6 +63,69 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "A1_BackEnd.Controllers.TechnicianController",
+    "Method": "GetTechnicians",
+    "RelativePath": "api/Technician",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "A1_BackEnd.Controllers.TechnicianController",
+    "Method": "AddTechnician",
+    "RelativePath": "api/Technician",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "technician",
+        "Type": "A1_BackEnd.Models.Technician",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "A1_BackEnd.Controllers.TechnicianController",
+    "Method": "UpdateTechnician",
+    "RelativePath": "api/Technician/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "updatedTechnician",
+        "Type": "A1_BackEnd.Models.Technician",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "A1_BackEnd.Controllers.TechnicianController",
+    "Method": "DeleteTechnician",
+    "RelativePath": "api/Technician/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "A1_BackEnd.Controllers.UserController",
     "Method": "GetUsers",
     "RelativePath": "api/User",

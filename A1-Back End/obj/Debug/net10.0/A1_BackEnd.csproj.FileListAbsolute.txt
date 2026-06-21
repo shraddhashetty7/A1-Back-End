@@ -38,3 +38,5 @@ D:\A1 Technician Project\A1-Back End\A1-Back End\A1-Back End\obj\Debug\net10.0\A
 D:\A1 Technician Project\A1-Back End\A1-Back End\A1-Back End\obj\Debug\net10.0\ref\A1_BackEnd.dll
 D:\A1 Technician Project\A1-Back End\A1-Back End\A1-Back End\bin\Debug\net10.0\Data\users.json
 D:\A1 Technician Project\A1-Back End\A1-Back End\A1-Back End\bin\Debug\net10.0\Data\bookings.json
+D:\A1 Technician Project\A1-Back End\A1-Back End\A1-Back End\obj\Debug\net10.0\A1_BackEnd.sourcelink.json
+D:\A1 Technician Project\A1-Back End\A1-Back End\A1-Back End\bin\Debug\net10.0\Data\technicians.json

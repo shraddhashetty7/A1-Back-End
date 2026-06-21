@@ -6,7 +6,9 @@
     "Address": "Sulya",
     "BookingDate": "2026-04-25T10:00:00",
     "ProblemDescription": "AC not cooling",
-    "Status": "Pending"
+    "Status": "Assigned",
+    "TechnicianId": 0,
+    "TechnicianName": ""
   },
   {
     "Id": 2,
@@ -15,7 +17,9 @@
     "Address": "\nshyam sudar\nlinenene, manehatti, bomba\n, ,  - 576104\nPhone: 1478523\nEmail: sjdjdjje@gmail.com\n",
     "BookingDate": "2026-06-10T12:44:00Z",
     "ProblemDescription": "",
-    "Status": "Pending"
+    "Status": "Assigned",
+    "TechnicianId": 0,
+    "TechnicianName": ""
   },
   {
     "Id": 3,
@@ -24,7 +28,9 @@
     "Address": "\nsunitha\nchemboor, nakanda, bihar\n, ,  - 576102\nPhone: 369852147\nEmail: shraddha@gmail.com\n",
     "BookingDate": "2026-06-12T11:41:00Z",
     "ProblemDescription": "Cooling Problem",
-    "Status": "Pending"
+    "Status": "Assigned",
+    "TechnicianId": null,
+    "TechnicianName": null
   },
   {
     "Id": 4,
@@ -33,6 +39,30 @@
     "Address": "\nsunitha\nchemboor, nakanda, bihar\n, ,  - 576102\nPhone: 369852147\nEmail: shraddha@gmail.com\n",
     "BookingDate": "2026-06-15T11:42:00Z",
     "ProblemDescription": "Cooling Problem",
-    "Status": "Pending"
+    "Status": "Completed",
+    "TechnicianId": null,
+    "TechnicianName": null
+  },
+  {
+    "Id": 5,
+    "CustomerName": "sunil ",
+    "ServiceType": "Bathroom Plumbing, Shower Installation, Water Tank Cleaning",
+    "Address": "\nsunil \nplot 2, kolekar road, old hunbli\n, ,  - 576102\nPhone: 7896325874\nEmail: shryyay@gmail.com\n",
+    "BookingDate": "2026-06-24T08:20:00Z",
+    "ProblemDescription": "",
+    "Status": "In Progress",
+    "TechnicianId": null,
+    "TechnicianName": null
+  },
+  {
+    "Id": 6,
+    "CustomerName": "leela",
+    "ServiceType": "Bathroom Plumbing, Shower Installation, Water Tank Cleaning, Pipe Installation",
+    "Address": "\nleela\nchaembur village, maharashtra district, bombay\n, ,  - 576213\nPhone: 1478523698\nEmail: leelavati@gmail.com\n",
+    "BookingDate": "2026-06-20T09:55:00Z",
+    "ProblemDescription": "",
+    "Status": "Completed",
+    "TechnicianId": null,
+    "TechnicianName": null
   }
 ]
